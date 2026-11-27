@@ -1,11 +1,17 @@
+import type React from "react"
+import type { ReactNode } from "react";
 import style from "./Sidebar.module.scss"
 
-function Sidebar() {
+type Sidebar = {
+  children: React.ReactNode
+}
+
+function Sidebar({children}: Sidebar) {
   return (
-    <nav className={style.sidebar}>
-        <p>sidebar</p>
-    </nav>
+    <aside className={style.sidebar}>
+      {children}
+    </aside>
   )
 }
 
-export default Sidebar
+export default Sidebar;

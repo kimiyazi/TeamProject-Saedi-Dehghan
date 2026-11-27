@@ -1,0 +1,76 @@
+.TeamMember{
+    width: 95%;
+    height: auto;
+    background-color: var(--bg-color);
+    padding: 5px;
+    margin: 10px 5px;
+    border-radius: 10px;
+}
+
+.AddTeamMember{
+   border: solid 1px rgba($color: #3642df, $alpha: 0.1);
+   padding: 5px;
+   border-radius: 10px;
+   display: flex;
+   flex-direction: column;
+   gap: 5px;
+   margin-bottom: 8px;
+   
+}
+
+.Form{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+
+}
+
+.Form div{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.Form input,
+.Form select,
+.Form button{
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    width: 100%;
+}
+
+.Form button{
+    background-color: #438adb;
+    color:white ;
+    cursor: pointer;
+}
+
+.MemberList{
+   border: solid 1px rgba($color: #3642df, $alpha: 0.1);
+   padding: 5px;
+   border-radius: 10px;
+    
+}
+
+.Table{
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid rgba($color: #3c24a7, $alpha: 0.1);
+    width: 100%;
+    table-layout: fixed;
+    border-radius: 8px;
+    text-align: center;
+    overflow: hidden;
+    
+    th{
+        padding: 0 10px;
+        background-color: #3d16a8;
+        color: #ddd;
+        border-right: 1px solid #ddd
+    }
+    td{
+        padding: 0 10px;
+        
+    }
+}
